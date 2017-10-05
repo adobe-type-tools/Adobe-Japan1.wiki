@@ -6,7 +6,7 @@ The following sections detail changes that are anticipated, such as additional m
 
 As of this writing, there are no mappings that are scheduled to be added to the Unicode CMap resources for this character collection.
 
-### Adobe-Japan1-7
+### Adobe-Japan1-7 Candidates
 
 The following are candidate glyphs for Supplement 7:
 
