@@ -16,10 +16,10 @@ The following are candidate glyphs for Supplement 7:
 
 The following table shows the three glyphs for JIS X 0212-1990 kanji that are considered candidates for Supplement 7, along with their related forms that are in Supplement 5. Adobe-Japan2-0 CIDs are also provided for reference.
 
-**JIS X 0212** | **Adobe-Japan2-0** | **Supplement 5 CID** | **Kanji** | **JIS X 0213** | **Unicode**
+**JIS X 0212** | **Adobe-Japan2-0** | **Supplement 5** | **Kanji** | **JIS X 0213** | **Unicode**
 --- | --- | --- | --- | --- | ---
-3443 | CID+2001 | 17749 | 暀 | 2-1410 | U+6680
-3811 | CID+2345 | 16923 | 殩 | 1-8639 | U+6BA9
-3868 | CID+2402 | 16928 | 汴 | 1-8652 | U+6C74
+3443 | CID+2001 | CID+17749 | 暀 | 2-1410 | U+6680
+3811 | CID+2345 | CID+16923 | 殩 | 1-8639 | U+6BA9
+3868 | CID+2402 | CID+16928 | 汴 | 1-8652 | U+6C74
 ***
 That is all.
