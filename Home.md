@@ -1,16 +1,10 @@
 ## Anticipated Changes
 
-The following sections detail changes that are anticipated, such as additional mappings for the Unicode CMap resources, and the prospects for Supplements 7 and 8.
+The following sections detail changes that are anticipated, such as additional mappings for the Unicode CMap resources, and the prospects for Supplement 8.
 
 ### Additional CMap Resource Mappings
 
 As of this writing, there are no mappings that are scheduled to be added to the Unicode CMap resources for this character collection.
-
-### Adobe-Japan1-7
-
-Supplement 7 will include exactly two glyphs&mdash;CIDs 23058 and 23059&mdash;that correspond to U+32FF, which has been reserved for the two-kanji square ligature that represents Japan's forthcoming new era name whose official use begins on 2019-05-01. This character will be included in Unicode Version 12.1. CID+23058 will map from U+32FF, and CID+23059 is its vertical variant that will be accessible via the &#x27;vert&#x27; GSUB feature. Adobe-Japan1-7 will be published shortly after the name of the new era is announced. As a result, any glyphs that were Supplement 7 candidates are now Supplement 8 candidates.
-
-Note that the [CMap Resources](https://github.com/adobe-type-tools/cmap-resources/) and [Mapping Resources for PDF](https://github.com/adobe-type-tools/mapping-resources-pdf) projects were updated on 2018-07-30 to reflect the CIDs and code points that correspond to Adobe-Japan1-7.
 
 ### Adobe-Japan1-8 Candidates
 
